@@ -391,6 +391,6 @@ aws ec2 describe-availability-zones --region us-east-1
 
 ## 관련 문서
 
-- [페일오버 절차](./failover-procedures)
-- [시드 데이터](./seed-data)
-- [트러블슈팅](./troubleshooting)
+- [페일오버 절차](./failover-procedures.md)
+- [시드 데이터](./seed-data.md)
+- [트러블슈팅](./troubleshooting.md)

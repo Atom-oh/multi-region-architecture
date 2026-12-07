@@ -465,6 +465,6 @@ echo "DNS 롤백 완료. 데이터베이스는 수동 확인 필요."
 
 ## 관련 문서
 
-- [재해 복구](./disaster-recovery)
-- [트러블슈팅](./troubleshooting)
+- [재해 복구](./disaster-recovery.md)
+- [트러블슈팅](./troubleshooting.md)
 - [관측성 개요](/observability/overview.md)

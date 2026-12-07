@@ -470,7 +470,7 @@ echo "=== 진단 완료 ==="
 
 ## 관련 문서
 
-- [재해 복구](./disaster-recovery)
-- [페일오버 절차](./failover-procedures)
+- [재해 복구](./disaster-recovery.md)
+- [페일오버 절차](./failover-procedures.md)
 - [관측성 개요](/observability/overview.md)
 - [분산 추적](/observability/distributed-tracing.md)

@@ -284,7 +284,7 @@ aws logs start-query \
 
 ## 관련 문서
 
-- [분산 추적](./distributed-tracing) - OpenTelemetry 상세 설정
-- [Prometheus 메트릭](./metrics-prometheus) - 메트릭 수집 및 알림
-- [로깅](./logging) - Fluent Bit 및 로그 포맷
-- [대시보드](./dashboards) - Grafana 대시보드 구성
+- [분산 추적](./distributed-tracing.md) - OpenTelemetry 상세 설정
+- [Prometheus 메트릭](./metrics-prometheus.md) - 메트릭 수집 및 알림
+- [로깅](./logging.md) - Fluent Bit 및 로그 포맷
+- [대시보드](./dashboards.md) - Grafana 대시보드 구성

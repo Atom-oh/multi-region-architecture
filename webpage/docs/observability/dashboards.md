@@ -461,6 +461,6 @@ open http://localhost:3000
 
 ## 관련 문서
 
-- [관측성 개요](./overview)
-- [Prometheus 메트릭](./metrics-prometheus)
-- [분산 추적](./distributed-tracing)
+- [관측성 개요](./overview.md)
+- [Prometheus 메트릭](./metrics-prometheus.md)
+- [분산 추적](./distributed-tracing.md)

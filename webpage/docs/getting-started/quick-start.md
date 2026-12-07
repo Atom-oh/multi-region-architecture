@@ -387,6 +387,6 @@ kubectl --context=mall-east describe pod <pod-name> -n <namespace>
 
 ## 다음 단계
 
-- [로컬 개발 환경](./local-development) 설정
-- [프로젝트 구조](./project-structure) 이해
+- [로컬 개발 환경](./local-development.md) 설정
+- [프로젝트 구조](./project-structure.md) 이해
 - [아키텍처 개요](/architecture/overview) 학습

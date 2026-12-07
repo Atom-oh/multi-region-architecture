@@ -415,6 +415,6 @@ flowchart TB
 
 ## 다음 단계
 
-- [네트워크 아키텍처](./network) - VPC 설계 및 리전 간 연결
-- [데이터 아키텍처](./data) - 데이터 스토어별 복제 전략
-- [재해 복구](./disaster-recovery) - 상세 페일오버 절차
+- [네트워크 아키텍처](./network.md) - VPC 설계 및 리전 간 연결
+- [데이터 아키텍처](./data.md) - 데이터 스토어별 복제 전략
+- [재해 복구](./disaster-recovery.md) - 상세 페일오버 절차

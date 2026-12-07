@@ -479,5 +479,5 @@ flowchart TB
 
 ## Next Steps
 
-- [Data Architecture](./data) - Network configuration for data stores
-- [Security](./security) - WAF, Security Group detailed rules
+- [Data Architecture](./data.md) - Network configuration for data stores
+- [Security](./security.md) - WAF, Security Group detailed rules

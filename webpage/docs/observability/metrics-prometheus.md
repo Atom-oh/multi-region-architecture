@@ -558,6 +558,6 @@ curl -X POST http://localhost:9093/api/v2/alerts \
 
 ## 관련 문서
 
-- [관측성 개요](./overview)
-- [대시보드](./dashboards)
-- [분산 추적](./distributed-tracing)
+- [관측성 개요](./overview.md)
+- [대시보드](./dashboards.md)
+- [분산 추적](./distributed-tracing.md)

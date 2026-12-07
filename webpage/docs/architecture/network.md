@@ -479,5 +479,5 @@ flowchart TB
 
 ## 다음 단계
 
-- [데이터 아키텍처](./data) - 데이터 스토어별 네트워크 설정
-- [보안](./security) - WAF, Security Group 상세 규칙
+- [데이터 아키텍처](./data.md) - 데이터 스토어별 네트워크 설정
+- [보안](./security.md) - WAF, Security Group 상세 규칙
