@@ -959,5 +959,5 @@ async def sync_products_to_opensearch():
 
 ## Next Steps
 
-- [Event-Driven Architecture](./event-driven) - MSK Kafka topics and event patterns
-- [Disaster Recovery](./disaster-recovery) - Data replication and failover
+- [Event-Driven Architecture](./event-driven.md) - MSK Kafka topics and event patterns
+- [Disaster Recovery](./disaster-recovery.md) - Data replication and failover

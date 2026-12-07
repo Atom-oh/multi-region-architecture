@@ -273,7 +273,7 @@ flowchart TB
 
 ## 다음 단계
 
-- [멀티리전 설계](./multi-region-design) - Write-Primary/Read-Local 패턴 상세
-- [네트워크 아키텍처](./network) - VPC 설계 및 보안 그룹
-- [데이터 아키텍처](./data) - 데이터 스토어별 스키마 및 패턴
-- [이벤트 기반 아키텍처](./event-driven) - MSK Kafka 토픽 및 SAGA 패턴
+- [멀티리전 설계](./multi-region-design.md) - Write-Primary/Read-Local 패턴 상세
+- [네트워크 아키텍처](./network.md) - VPC 설계 및 보안 그룹
+- [데이터 아키텍처](./data.md) - 데이터 스토어별 스키마 및 패턴
+- [이벤트 기반 아키텍처](./event-driven.md) - MSK Kafka 토픽 및 SAGA 패턴

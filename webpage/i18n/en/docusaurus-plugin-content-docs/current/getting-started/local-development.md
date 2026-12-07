@@ -589,6 +589,6 @@ python -m debugpy --listen 5678 --wait-for-client -m uvicorn app.main:app
 
 ## Next Steps
 
-- Understand [Project Structure](./project-structure)
+- Understand [Project Structure](./project-structure.md)
 - Refer to [Service Development Guide](/services/overview)
 - Learn [Testing Strategy](/deployment/ci-cd-pipeline)

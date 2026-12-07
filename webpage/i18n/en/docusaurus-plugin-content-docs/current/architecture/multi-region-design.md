@@ -415,6 +415,6 @@ flowchart TB
 
 ## Next Steps
 
-- [Network Architecture](./network) - VPC design and cross-region connectivity
-- [Data Architecture](./data) - Replication strategies by data store
-- [Disaster Recovery](./disaster-recovery) - Detailed failover procedures
+- [Network Architecture](./network.md) - VPC design and cross-region connectivity
+- [Data Architecture](./data.md) - Replication strategies by data store
+- [Disaster Recovery](./disaster-recovery.md) - Detailed failover procedures
