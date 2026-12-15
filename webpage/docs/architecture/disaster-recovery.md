@@ -612,5 +612,5 @@ resource "aws_cloudwatch_metric_alarm" "route53_health_use1" {
 
 ## 다음 단계
 
-- [보안](./security) - 보안 아키텍처 및 규정 준수
-- [멀티리전 설계](./multi-region-design) - 리전 역할 및 트래픽 라우팅
+- [보안](./security.md) - 보안 아키텍처 및 규정 준수
+- [멀티리전 설계](./multi-region-design.md) - 리전 역할 및 트래픽 라우팅

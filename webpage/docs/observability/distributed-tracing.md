@@ -530,6 +530,6 @@ tail_sampling:
 
 ## 관련 문서
 
-- [관측성 개요](./overview)
-- [Prometheus 메트릭](./metrics-prometheus)
-- [로깅](./logging)
+- [관측성 개요](./overview.md)
+- [Prometheus 메트릭](./metrics-prometheus.md)
+- [로깅](./logging.md)

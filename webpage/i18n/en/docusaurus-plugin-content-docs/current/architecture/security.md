@@ -843,5 +843,5 @@ resource "aws_cloudwatch_event_target" "guardduty_sns" {
 
 ## Next Steps
 
-- [Network Architecture](./network) - Network security details
-- [Disaster Recovery](./disaster-recovery) - DR security considerations
+- [Network Architecture](./network.md) - Network security details
+- [Disaster Recovery](./disaster-recovery.md) - DR security considerations

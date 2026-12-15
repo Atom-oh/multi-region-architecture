@@ -387,6 +387,6 @@ kubectl --context=mall-east describe pod <pod-name> -n <namespace>
 
 ## Next Steps
 
-- Set up [Local Development Environment](./local-development)
-- Understand [Project Structure](./project-structure)
+- Set up [Local Development Environment](./local-development.md)
+- Understand [Project Structure](./project-structure.md)
 - Learn [Architecture Overview](/architecture/overview)

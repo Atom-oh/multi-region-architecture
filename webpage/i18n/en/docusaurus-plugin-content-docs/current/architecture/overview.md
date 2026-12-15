@@ -273,7 +273,7 @@ flowchart TB
 
 ## Next Steps
 
-- [Multi-Region Design](./multi-region-design) - Write-Primary/Read-Local pattern details
-- [Network Architecture](./network) - VPC design and security groups
-- [Data Architecture](./data) - Data store schemas and patterns
-- [Event-Driven Architecture](./event-driven) - MSK Kafka topics and SAGA pattern
+- [Multi-Region Design](./multi-region-design.md) - Write-Primary/Read-Local pattern details
+- [Network Architecture](./network.md) - VPC design and security groups
+- [Data Architecture](./data.md) - Data store schemas and patterns
+- [Event-Driven Architecture](./event-driven.md) - MSK Kafka topics and SAGA pattern

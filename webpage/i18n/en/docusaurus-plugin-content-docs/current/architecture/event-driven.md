@@ -735,5 +735,5 @@ class IdempotentEventHandler:
 
 ## Next Steps
 
-- [Disaster Recovery](./disaster-recovery) - Event-based recovery procedures
-- [Data Architecture](./data) - Data store synchronization
+- [Disaster Recovery](./disaster-recovery.md) - Event-based recovery procedures
+- [Data Architecture](./data.md) - Data store synchronization

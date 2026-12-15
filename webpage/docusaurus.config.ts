@@ -9,6 +9,8 @@ const config: Config = {
 
   url: 'https://www.atomai.click',
   baseUrl: '/multi-region-architecture/',
+  // GitHub Pages serves /a/ and 301s /a -> /a/; emit slash URLs in links, canonical and sitemap.
+  trailingSlash: true,
 
   organizationName: 'Atom-oh',
   projectName: 'multi-region-architecture',

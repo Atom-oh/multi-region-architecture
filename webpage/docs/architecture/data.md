@@ -959,5 +959,5 @@ async def sync_products_to_opensearch():
 
 ## 다음 단계
 
-- [이벤트 기반 아키텍처](./event-driven) - MSK Kafka 토픽 및 이벤트 패턴
-- [재해 복구](./disaster-recovery) - 데이터 복제 및 페일오버
+- [이벤트 기반 아키텍처](./event-driven.md) - MSK Kafka 토픽 및 이벤트 패턴
+- [재해 복구](./disaster-recovery.md) - 데이터 복제 및 페일오버

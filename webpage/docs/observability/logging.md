@@ -569,6 +569,6 @@ kubectl logs <pod-name> | head -1 | jq 'has("timestamp", "level", "service", "me
 
 ## 관련 문서
 
-- [관측성 개요](./overview)
-- [분산 추적](./distributed-tracing)
-- [대시보드](./dashboards)
+- [관측성 개요](./overview.md)
+- [분산 추적](./distributed-tracing.md)
+- [대시보드](./dashboards.md)

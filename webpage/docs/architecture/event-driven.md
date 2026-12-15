@@ -735,5 +735,5 @@ class IdempotentEventHandler:
 
 ## 다음 단계
 
-- [재해 복구](./disaster-recovery) - 이벤트 기반 복구 절차
-- [데이터 아키텍처](./data) - 데이터 스토어 동기화
+- [재해 복구](./disaster-recovery.md) - 이벤트 기반 복구 절차
+- [데이터 아키텍처](./data.md) - 데이터 스토어 동기화

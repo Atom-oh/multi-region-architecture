@@ -451,6 +451,6 @@ redis-cli -h $ELASTICACHE_ENDPOINT --tls FLUSHALL
 
 ## 관련 문서
 
-- [재해 복구](./disaster-recovery)
-- [트러블슈팅](./troubleshooting)
+- [재해 복구](./disaster-recovery.md)
+- [트러블슈팅](./troubleshooting.md)
 - [데이터 아키텍처](/architecture/data)

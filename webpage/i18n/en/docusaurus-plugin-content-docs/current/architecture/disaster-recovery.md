@@ -612,5 +612,5 @@ resource "aws_cloudwatch_metric_alarm" "route53_health_use1" {
 
 ## Next Steps
 
-- [Security](./security) - Security architecture and compliance
-- [Multi-Region Design](./multi-region-design) - Region roles and traffic routing
+- [Security](./security.md) - Security architecture and compliance
+- [Multi-Region Design](./multi-region-design.md) - Region roles and traffic routing

@@ -589,6 +589,6 @@ python -m debugpy --listen 5678 --wait-for-client -m uvicorn app.main:app
 
 ## 다음 단계
 
-- [프로젝트 구조](./project-structure) 이해
+- [프로젝트 구조](./project-structure.md) 이해
 - [서비스 개발 가이드](/services/overview) 참고
 - [테스트 전략](/deployment/ci-cd-pipeline) 학습

@@ -232,4 +232,4 @@ Verify the following items before deployment:
 
 ## Next Steps
 
-Once all prerequisites are met, proceed to the [Quick Start Guide](./quick-start).
+Once all prerequisites are met, proceed to the [Quick Start Guide](./quick-start.md).
